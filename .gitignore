@@ -1,0 +1,22 @@
+# Environments
+venv/
+env/
+.env
+
+# Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data
+football_data/
+*.csv
+*.zip
+
+# Models
+models/
+*.pkl
+
+# Editor
+.vscode/
+.idea/
