@@ -10,7 +10,6 @@ __pycache__/
 
 # Data
 football_data/
-*.csv
 *.zip
 
 # Models
